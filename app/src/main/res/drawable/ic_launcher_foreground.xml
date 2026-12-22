@@ -1,0 +1,22 @@
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Back history layer -->
+    <path
+        android:fillColor="#D3E6E8"
+        android:pathData="M34,26h44c4.4,0 8,3.6 8,8v36c0,4.4 -3.6,8 -8,8H34c-4.4,0 -8,-3.6 -8,-8V34c0,-4.4 3.6,-8 8,-8z" />
+    <!-- Front slate-teal card -->
+    <path
+        android:fillColor="#2C6E75"
+        android:pathData="M28,32h46c4.4,0 8,3.6 8,8v36c0,4.4 -3.6,8 -8,8H28c-4.4,0 -8,-3.6 -8,-8V40c0,-4.4 3.6,-8 8,-8z" />
+    <!-- Bell silhouette -->
+    <path
+        android:fillColor="#FFFFFF"
+        android:pathData="M51,44c-5.5,0 -10,4.5 -10,10v7l-3,3v2h26v-2l-3,-3v-7c0,-5.5 -4.5,-10 -10,-10zM51,71c2.2,0 4,-1.8 4,-4h-8c0,2.2 1.8,4 4,4z" />
+    <!-- Warm sand badge dot -->
+    <path
+        android:fillColor="#C68B53"
+        android:pathData="M78,34m-6,0a6,6 0,1 1,12 0a6,6 0,1 1,-12 0" />
+</vector>
