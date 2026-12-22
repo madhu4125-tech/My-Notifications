@@ -114,7 +114,6 @@ fun VaultScreen(
                 )
             }
 
-            // Sleek pill-shaped search bar
             Surface(
                 modifier = Modifier
                     .fillMaxWidth()
@@ -159,7 +158,6 @@ fun VaultScreen(
                 )
             }
 
-            // Pill filter chips with "All" option
             if (trackedApps.isNotEmpty()) {
                 LazyRow(
                     contentPadding = PaddingValues(horizontal = 16.dp, vertical = 4.dp),
@@ -302,7 +300,6 @@ private fun NotificationCard(
             modifier = Modifier.padding(14.dp),
             verticalAlignment = Alignment.Top
         ) {
-            // App icon or clean monogram fallback
             Box(
                 modifier = Modifier
                     .size(40.dp)
